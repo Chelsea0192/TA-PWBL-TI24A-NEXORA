@@ -86,3 +86,5 @@ model RoomFacility {
 
   @@id([roomId, facilityId])
 }
+
+model Booking {}
