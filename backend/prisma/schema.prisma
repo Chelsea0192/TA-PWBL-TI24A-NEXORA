@@ -35,3 +35,7 @@ enum PaymentStatus {
   PAID
   CANCELLED
 }
+
+model User {
+  id Int @id @default(autoincrement())
+}
