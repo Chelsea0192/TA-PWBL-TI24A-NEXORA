@@ -65,4 +65,5 @@ model Room {
   createdAt   DateTime       @default(now())
   updatedAt   DateTime       @updatedAt
   facilities  RoomFacility[]
+  bookings    Booking[]
 }
