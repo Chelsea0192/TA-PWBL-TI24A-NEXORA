@@ -73,4 +73,6 @@ model Facility {
   name        String         @unique
   description String?
   icon        String?
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
 }
