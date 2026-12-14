@@ -21,3 +21,11 @@ enum RoomStatus {
   BOOKED
   MAINTENANCE
 }
+
+enum BookingStatus {
+  PENDING
+  CONFIRMED
+  CHECKED_IN
+  COMPLETED
+  CANCELLED
+}
