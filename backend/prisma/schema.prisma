@@ -79,4 +79,6 @@ model Facility {
 }
 
 model RoomFacility {
+  roomId     Int
+  facilityId Int
 }
