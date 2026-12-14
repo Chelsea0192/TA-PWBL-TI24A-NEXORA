@@ -81,4 +81,6 @@ model Facility {
 model RoomFacility {
   roomId     Int
   facilityId Int
+  room       Room     @relation(fields: [roomId], references: [id], onDelete: Cascade)
+
 }
