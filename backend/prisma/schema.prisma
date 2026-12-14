@@ -58,4 +58,5 @@ model Room {
   name        String
   type        String
   price       Int
+  capacity    Int
 }
