@@ -96,4 +96,5 @@ model Booking {
   guests     Int           @default(1)
   totalPrice Int
   notes      String?
+  status     BookingStatus @default(PENDING)
 }
