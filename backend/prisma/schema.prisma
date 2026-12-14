@@ -64,4 +64,5 @@ model Room {
   status      RoomStatus     @default(AVAILABLE)
   createdAt   DateTime       @default(now())
   updatedAt   DateTime       @updatedAt
+  facilities  RoomFacility[]
 }
