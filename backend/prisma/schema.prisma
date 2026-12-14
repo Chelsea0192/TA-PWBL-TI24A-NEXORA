@@ -57,5 +57,5 @@ model Room {
   roomNumber  String         @unique
   name        String
   type        String
-
+  price       Int
 }
