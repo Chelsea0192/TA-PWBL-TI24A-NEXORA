@@ -93,4 +93,5 @@ model Booking {
   roomId     Int
   checkIn    DateTime
   checkOut   DateTime
+  guests     Int           @default(1)
 }
