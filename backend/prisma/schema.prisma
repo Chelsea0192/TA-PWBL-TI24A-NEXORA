@@ -77,3 +77,6 @@ model Facility {
   updatedAt   DateTime       @updatedAt
    rooms       RoomFacility[]
 }
+
+model RoomFacility {
+}
