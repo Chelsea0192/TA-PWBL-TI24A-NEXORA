@@ -89,4 +89,6 @@ model RoomFacility {
 
 model Booking {
   id         Int           @id @default(autoincrement())
+  userId     Int
+  roomId     Int
 }
