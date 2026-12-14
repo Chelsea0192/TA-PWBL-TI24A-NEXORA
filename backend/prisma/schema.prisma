@@ -61,4 +61,5 @@ model Room {
   capacity    Int
   description String?
   imageUrl    String?
+  status      RoomStatus     @default(AVAILABLE)
 }
