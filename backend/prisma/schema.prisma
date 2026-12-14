@@ -60,4 +60,5 @@ model Room {
   price       Int
   capacity    Int
   description String?
+  imageUrl    String?
 }
