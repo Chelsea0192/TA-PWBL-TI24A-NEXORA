@@ -97,4 +97,6 @@ model Booking {
   totalPrice Int
   notes      String?
   status     BookingStatus @default(PENDING)
+  createdAt  DateTime      @default(now())
+  updatedAt  DateTime      @updatedAt
 }
