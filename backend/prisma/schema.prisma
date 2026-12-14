@@ -68,4 +68,7 @@ model Room {
   bookings    Booking[]
 }
 
-model Facility {}
+model Facility {
+  id          Int            @id @default(autoincrement())
+  name        String         @unique
+}
