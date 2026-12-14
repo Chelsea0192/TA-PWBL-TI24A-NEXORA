@@ -55,5 +55,6 @@ model User {
 model Room {
   id          Int            @id @default(autoincrement())
   roomNumber  String         @unique
+  type        String
 
 }
