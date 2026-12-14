@@ -67,3 +67,5 @@ model Room {
   facilities  RoomFacility[]
   bookings    Booking[]
 }
+
+model Facility {}
