@@ -59,4 +59,5 @@ model Room {
   type        String
   price       Int
   capacity    Int
+  description String?
 }
