@@ -8,6 +8,7 @@ import { RoomsModule } from './rooms/rooms.module.js';
 import { FacilitiesModule } from './facilities/facilities.module.js';
 import { BookingsModule } from './bookings/bookings.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
+import { PrismaModule } from './prisma/prisma.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -27,6 +28,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     FacilitiesModule,
     BookingsModule,
     PaymentsModule,
+    PrismaModule,
   ],
   controllers: [AppController],
   providers: [AppService],
