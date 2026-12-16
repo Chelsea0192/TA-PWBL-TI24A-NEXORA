@@ -103,3 +103,8 @@ model Booking {
   room       Room          @relation(fields: [roomId], references: [id], onDelete: Cascade)
   payment    Payment?
 }
+
+model Payment {
+  id        Int           @id @default(autoincrement())
+
+}
