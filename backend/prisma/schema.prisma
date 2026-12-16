@@ -108,4 +108,5 @@ model Payment {
   id        Int           @id @default(autoincrement())
   bookingId Int           @unique
   amount    Int
+  method    String        @default("CASH_ON_ARRIVAL")
 }
