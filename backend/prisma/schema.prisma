@@ -109,4 +109,5 @@ model Payment {
   bookingId Int           @unique
   amount    Int
   method    String        @default("CASH_ON_ARRIVAL")
+  status    PaymentStatus @default(UNPAID)
 }
