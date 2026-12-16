@@ -111,5 +111,5 @@ model Payment {
   method    String        @default("CASH_ON_ARRIVAL")
   status    PaymentStatus @default(UNPAID)
   paidAt    DateTime?
-
+  createdAt DateTime      @default(now())
 }
