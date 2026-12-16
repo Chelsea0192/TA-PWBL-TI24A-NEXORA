@@ -106,5 +106,5 @@ model Booking {
 
 model Payment {
   id        Int           @id @default(autoincrement())
-
+  bookingId Int           @unique
 }
