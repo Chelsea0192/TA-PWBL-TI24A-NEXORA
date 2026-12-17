@@ -20,6 +20,9 @@ export default function DashboardPage() {
             apiFetch<Booking[]>('/bookings'),
             apiFetch<Payment[]>('/payments'),
          ])
+         .then(([rooms, users, bookings, payments]) => {
+            
+         }
      }
 
 }
