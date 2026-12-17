@@ -13,5 +13,8 @@ export default function DashboardPage() {
         revenue: 0
      })
 
-     useEffect(() => {}
+     useEffect(() => {
+         Promise.all([])
+     }
+
 }
