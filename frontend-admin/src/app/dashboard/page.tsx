@@ -10,5 +10,6 @@ export default function DashboardPage() {
         rooms: 0,
         users: 0,
         bookings: 0,
+        revenue: 0
      })
 }
