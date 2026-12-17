@@ -6,5 +6,7 @@ import { apiFetch, formatRupiah } from '@/lib/api';
 import { Booking, Payment, Room, User } from '@/types';
 
 export default function DashboardPage() {
-     const [stats, setStats] = useState({})
+     const [stats, setStats] = useState({
+        rooms: 0,
+     })
 }
