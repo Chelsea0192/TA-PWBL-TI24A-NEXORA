@@ -53,6 +53,8 @@ export default function DashboardPage() {
         return (
             <div
               key={c.label}
+            className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+
         }
     </div>
   )
