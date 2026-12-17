@@ -26,7 +26,12 @@ export default function DashboardPage() {
              .reduce((acc, p) => acc + p.amount, 0);
          }
 
-         setStats({})
+         setStats({
+          rooms: rooms.length,
+          users: users.filter((u) => u.role === 'USER').length,
+          bookings: bookings.length,
+          revenue,
+         })
      }
 
 }
