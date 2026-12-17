@@ -21,7 +21,7 @@ export default function DashboardPage() {
             apiFetch<Payment[]>('/payments'),
          ])
          .then(([rooms, users, bookings, payments]) => {
-            
+            const revenue = payments
          }
      }
 
