@@ -26,5 +26,6 @@ export default function HomePage() {
               <span className="font-semibold text-amber-300">
                 Cash di Tempat
               </span>{' '}
+              saat check-in.
      </div>
   )
