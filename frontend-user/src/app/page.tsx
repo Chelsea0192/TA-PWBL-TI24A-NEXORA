@@ -7,5 +7,6 @@ export default function HomePage() {
       <section className="relative overflow-hidden bg-stone-900 py-28 text-white">
       <img
       src="/images/hero-hotel.jpg"
+      alt="Hotel Arcefa"
      </div>
   )
