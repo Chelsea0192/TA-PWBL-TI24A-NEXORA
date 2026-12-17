@@ -14,7 +14,9 @@ export default function DashboardPage() {
      })
 
      useEffect(() => {
-         Promise.all([])
+         Promise.all([
+            apiFetch<Room[]>('/rooms'),
+         ])
      }
 
 }
