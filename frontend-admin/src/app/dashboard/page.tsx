@@ -16,6 +16,7 @@ export default function DashboardPage() {
      useEffect(() => {
          Promise.all([
             apiFetch<Room[]>('/rooms'),
+            apiFetch<User[]>('/users'),
          ])
      }
 
