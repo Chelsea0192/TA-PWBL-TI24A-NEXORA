@@ -34,5 +34,6 @@ export default function DashboardPage() {
       .catch(console.error);
   }, []);
   const cards = [
-    
+        { label: 'Total Kamar', value: stats.rooms, icon: BedDouble, color: 'bg-amber-50 text-amber-700' },
+
   ]
