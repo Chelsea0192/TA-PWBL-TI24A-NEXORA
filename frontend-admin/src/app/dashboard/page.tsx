@@ -51,6 +51,8 @@ export default function DashboardPage() {
         {cards.map((c) => {
             const Icon = c.icon;
         return (
+            <div
+              key={c.label}
         }
     </div>
   )
