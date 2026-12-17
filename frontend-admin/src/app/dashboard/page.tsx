@@ -36,5 +36,6 @@ export default function DashboardPage() {
   const cards = [
         { label: 'Total Kamar', value: stats.rooms, icon: BedDouble, color: 'bg-amber-50 text-amber-700' },
         { label: 'Pelanggan', value: stats.users, icon: Users, color: 'bg-sky-50 text-sky-700' },
+        { label: 'Total Reservasi', value: stats.bookings, icon: CalendarCheck, color: 'bg-indigo-50 text-indigo-700' },
 
   ]
