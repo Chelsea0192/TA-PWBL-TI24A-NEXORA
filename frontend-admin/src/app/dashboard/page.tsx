@@ -17,6 +17,7 @@ export default function DashboardPage() {
          Promise.all([
             apiFetch<Room[]>('/rooms'),
             apiFetch<User[]>('/users'),
+            apiFetch<Booking[]>('/bookings'),
          ])
      }
 
