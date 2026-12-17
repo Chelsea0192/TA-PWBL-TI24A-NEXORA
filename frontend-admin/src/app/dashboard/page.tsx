@@ -6,32 +6,30 @@ import { apiFetch, formatRupiah } from '@/lib/api';
 import { Booking, Payment, Room, User } from '@/types';
 
 export default function DashboardPage() {
-     const [stats, setStats] = useState({
-        rooms: 0,
-        users: 0,
-        bookings: 0,
-        revenue: 0
-     })
+  const [stats, setStats] = useState({
+    rooms: 0,
+    users: 0,
+    bookings: 0,
+    revenue: 0,
+  });
 
-     useEffect(() => {
-         Promise.all([
-            apiFetch<Room[]>('/rooms'),
-            apiFetch<User[]>('/users'),
-            apiFetch<Booking[]>('/bookings'),
-            apiFetch<Payment[]>('/payments'),
-         ])
-         .then(([rooms, users, bookings, payments]) => {
-            const revenue = payments
-             .filter((p) => p.status === 'PAID')
-             .reduce((acc, p) => acc + p.amount, 0);
-         }
-
-         setStats({
+  useEffect(() => {
+    Promise.all([
+      apiFetch<Room[]>('/rooms'),
+      apiFetch<User[]>('/users'),
+      apiFetch<Booking[]>('/bookings'),
+      apiFetch<Payment[]>('/payments'),
+    ])
+      .then(([rooms, users, bookings, payments]) => {
+        const revenue = payments
+          .filter((p) => p.status === 'PAID')
+          .reduce((acc, p) => acc + p.amount, 0);
+        setStats({
           rooms: rooms.length,
           users: users.filter((u) => u.role === 'USER').length,
           bookings: bookings.length,
           revenue,
-         })
-     }
-
-}
+        });
+      })
+      .catch(console.error);
+  }, []);
