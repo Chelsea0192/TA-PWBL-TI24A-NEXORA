@@ -23,5 +23,8 @@ export default function HomePage() {
             <p className="mt-5 text-lg leading-relaxed text-stone-200">
               Nikmati kamar elegan, fasilitas lengkap, dan proses reservasi
               online yang praktis. Pesan sekarang dan bayar langsung secara{' '}
+              <span className="font-semibold text-amber-300">
+                Cash di Tempat
+              </span>{' '}
      </div>
   )
