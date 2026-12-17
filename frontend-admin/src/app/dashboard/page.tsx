@@ -38,4 +38,10 @@ export default function DashboardPage() {
         { label: 'Pelanggan', value: stats.users, icon: Users, color: 'bg-sky-50 text-sky-700' },
         { label: 'Total Reservasi', value: stats.bookings, icon: CalendarCheck, color: 'bg-indigo-50 text-indigo-700' },
         { label: 'Pendapatan Cash', value: formatRupiah(stats.revenue), icon: CreditCard, color: 'bg-emerald-50 text-emerald-700' },
- ]
+ ];
+
+  return (
+    <div className="p-8">
+        
+    </div>
+  )
