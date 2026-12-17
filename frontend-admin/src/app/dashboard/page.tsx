@@ -25,6 +25,8 @@ export default function DashboardPage() {
              .filter((p) => p.status === 'PAID')
              .reduce((acc, p) => acc + p.amount, 0);
          }
+
+         setStats({})
      }
 
 }
