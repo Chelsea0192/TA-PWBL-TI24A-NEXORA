@@ -12,4 +12,6 @@ export default function DashboardPage() {
         bookings: 0,
         revenue: 0
      })
+
+     useEffect(() => {}
 }
