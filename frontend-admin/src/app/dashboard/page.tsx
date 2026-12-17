@@ -48,6 +48,8 @@ export default function DashboardPage() {
     </p>
 
     <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {cards.map((c) => {}
+        {cards.map((c) => {
+            const Icon = c.icon;
+        }
     </div>
   )
