@@ -17,5 +17,8 @@ export default function HomePage() {
               <Sparkles className="h-3.5 w-3.5" />
               Selamat Datang di Hotel Arcefa
             </span>
+          <h1 className="mt-6 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+              Kenyamanan Terbaik untuk Setiap Momen Menginap Anda
+            </h1>
      </div>
   )
