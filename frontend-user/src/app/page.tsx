@@ -20,5 +20,8 @@ export default function HomePage() {
           <h1 className="mt-6 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
               Kenyamanan Terbaik untuk Setiap Momen Menginap Anda
             </h1>
+            <p className="mt-5 text-lg leading-relaxed text-stone-200">
+              Nikmati kamar elegan, fasilitas lengkap, dan proses reservasi
+              online yang praktis. Pesan sekarang dan bayar langsung secara{' '}
      </div>
   )
