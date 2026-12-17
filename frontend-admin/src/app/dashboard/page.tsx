@@ -45,5 +45,9 @@ export default function DashboardPage() {
         <h1 className="text-2xl font-bold text-slate-900">Dashboard Admin</h1>
     <p className="mt-1 text-sm text-slate-500">
         Ringkasan operasional Hotel Arcefa.
+    </p>
+
+    <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
     </div>
   )
