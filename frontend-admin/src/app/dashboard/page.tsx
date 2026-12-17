@@ -18,6 +18,7 @@ export default function DashboardPage() {
             apiFetch<Room[]>('/rooms'),
             apiFetch<User[]>('/users'),
             apiFetch<Booking[]>('/bookings'),
+            apiFetch<Payment[]>('/payments'),
          ])
      }
 
