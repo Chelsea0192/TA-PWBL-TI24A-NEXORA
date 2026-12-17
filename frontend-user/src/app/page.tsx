@@ -5,6 +5,7 @@ export default function HomePage() {
      <div>
       {/* Hero Section with Public Image */}
       <section className="relative overflow-hidden bg-stone-900 py-28 text-white">
-
+      <img
+      src="/images/hero-hotel.jpg"
      </div>
   )
