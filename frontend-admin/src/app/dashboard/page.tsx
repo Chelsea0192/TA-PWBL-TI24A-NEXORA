@@ -22,6 +22,7 @@ export default function DashboardPage() {
          ])
          .then(([rooms, users, bookings, payments]) => {
             const revenue = payments
+             .filter((p) => p.status === 'PAID')
          }
      }
 
