@@ -9,5 +9,6 @@ export default function DashboardPage() {
      const [stats, setStats] = useState({
         rooms: 0,
         users: 0,
+        bookings: 0,
      })
 }
