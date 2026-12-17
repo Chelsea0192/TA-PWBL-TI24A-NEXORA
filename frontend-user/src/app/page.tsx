@@ -9,6 +9,13 @@ export default function HomePage() {
       src="/images/hero-hotel.jpg"
       alt="Hotel Arcefa"
       className="absolute inset-0 h-full w-full object-cover opacity-45"
-
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-stone-950/90 via-stone-900/75 to-transparent" />
+        <div className="relative mx-auto max-w-7xl px-6">
+          <div className="max-w-2xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-500/20 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-amber-200 backdrop-blur-sm">
+              <Sparkles className="h-3.5 w-3.5" />
+              Selamat Datang di Hotel Arcefa
+            </span>
      </div>
   )
