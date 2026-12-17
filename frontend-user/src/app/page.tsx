@@ -27,5 +27,14 @@ export default function HomePage() {
                 Cash di Tempat
               </span>{' '}
               saat check-in.
+              </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <Link
+                href="/kamar"
+                className="inline-flex items-center gap-2 rounded-full bg-amber-600 px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition hover:bg-amber-700"
+              >
+                Lihat Daftar Kamar
+                <ArrowRight className="h-4 w-4" />
+              </Link>
      </div>
   )
