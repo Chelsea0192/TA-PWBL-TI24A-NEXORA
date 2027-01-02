@@ -18,5 +18,5 @@ async function main() {
 }
 
 async function main() {
-    
+    await prisma.user.upsert({
 }
