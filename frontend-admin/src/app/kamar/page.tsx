@@ -28,5 +28,6 @@ export default function AdminKamarPage() {
             method: 'POST',
             body: JSON.stringify({
                 roomNumber,
+                name,
     }
 }
