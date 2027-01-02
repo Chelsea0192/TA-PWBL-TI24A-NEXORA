@@ -58,7 +58,9 @@ export default function AdminFasilitasPage() {
                 <button
                 type="submit"
                 className="inline-flex items-center gap-2 rounded-xl bg-amber-600 px-5 py-2 text-sm font-semibold text-white hover:bg-amber-700"
-                ></button>
+                >
+                    <Plus className="h-4 w-4" />
+                </button>
             </form>
         </div>
     )
