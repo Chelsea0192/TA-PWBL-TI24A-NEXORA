@@ -30,3 +30,4 @@ export default function AdminFasilitasPage() {
     };
 
     const handleDelete = async (id: number) => {
+        await apiFetch(`/facilities/${id}`, { method: 'DELETE' });
