@@ -37,5 +37,6 @@ export default function AdminKamarPage() {
         });
         setRoomNumber('');
         setName('');
+        setPrice('');
     }
 }
