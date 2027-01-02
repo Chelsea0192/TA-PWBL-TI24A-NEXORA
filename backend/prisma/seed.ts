@@ -74,6 +74,7 @@ const roomsData = [
     name: 'Arcefa Deluxe Room',
     type: 'Deluxe',
     price: 550000,
+    capacity: 2,
     imageUrl: '/images/room-deluxe.svg',
     description: 'Kamar luas dengan jendela besar, pencahayaan hangat, dan fasilitas lengkap.',
     },
