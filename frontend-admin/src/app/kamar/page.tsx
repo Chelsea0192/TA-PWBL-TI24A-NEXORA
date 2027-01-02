@@ -10,4 +10,5 @@ export default function AdminKamarPage() {
     const [roomNumber, setRoomNumber] = useState('');
     const [name, setName] = useState('');
     const [type, setType] = useState('Deluxe')
+    const [price, setPrice] = useState('');
 }
