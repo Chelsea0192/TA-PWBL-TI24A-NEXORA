@@ -7,4 +7,5 @@ import { Facility } from '@/types';
 
 export default function AdminFasilitasPage() {
     const [facilities, setFacilities] = useState<Facility[]>([]);
+    const [name, setName] = useState('');
 }
