@@ -43,5 +43,5 @@ async function main() {
   });
 
   const facilityNames = [
-    
+    { name: 'Wi-Fi Gratis', description: 'Internet cepat 24 jam' },
   ]
