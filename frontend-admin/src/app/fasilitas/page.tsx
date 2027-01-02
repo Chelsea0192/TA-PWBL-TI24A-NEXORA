@@ -70,6 +70,7 @@ export default function AdminFasilitasPage() {
                     className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
                     >
                         <div>
+                        <h3 className="font-bold text-slate-900">{f.name}</h3>
             </div>
         </div>
     )
