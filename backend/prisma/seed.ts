@@ -23,4 +23,5 @@ async function main() {
         update: {},
         create: {
             name: 'Admin Hotel Arcefa',
+            email: 'admin@arcefa.com',
 }
