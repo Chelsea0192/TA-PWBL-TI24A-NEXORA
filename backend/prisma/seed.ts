@@ -48,4 +48,6 @@ async function main() {
     { name: 'Smart TV', description: 'TV layar datar dengan layanan streaming' },
     { name: 'Sarapan Pagi', description: 'Termasuk sarapan untuk tamu' },
     { name: 'Kolam Renang', description: 'Akses kolam renang hotel' },
-  ]
+  ],
+
+  const facilities: { id: number }[] = [];
