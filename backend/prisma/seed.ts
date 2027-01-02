@@ -102,7 +102,7 @@ for (const r of roomsData) {
         where: { roomNumber: r.roomNumber },
         update: {},
         create: {
-            
+            ...r,
         }
      }
 }
