@@ -84,4 +84,5 @@ const roomsData = [
     type: 'Deluxe',
     price: 750000,
     capacity: 3,
+    imageUrl: '/images/room-deluxe.svg',
     }
