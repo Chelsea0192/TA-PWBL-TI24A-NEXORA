@@ -21,4 +21,8 @@ export default function AdminKamarPage() {
     useEffect(() => {
         loadRooms();
     }, []);
+
+    const handleCreate = async (e: React.FormEvent) => {
+        
+    }
 }
