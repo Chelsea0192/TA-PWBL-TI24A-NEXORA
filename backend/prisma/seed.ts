@@ -91,4 +91,5 @@ const roomsData = [
     roomNumber: '301',
     name: 'Arcefa Presidential Suite',
     type: 'Suite',
+    price: 1250000,
     }
