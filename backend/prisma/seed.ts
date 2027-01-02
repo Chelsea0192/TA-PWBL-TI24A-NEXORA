@@ -97,3 +97,6 @@ const roomsData = [
     description: 'Suite mewah dengan ruang tamu terpisah, pemandangan kota, dan akses penuh fasilitas hotel.',
     },
 ];
+for (const r of roomsData) {
+    
+}
