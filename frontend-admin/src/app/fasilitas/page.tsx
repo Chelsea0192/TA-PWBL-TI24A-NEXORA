@@ -53,6 +53,7 @@ export default function AdminFasilitasPage() {
                 placeholder="Deskripsi"
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
+                className="flex-1 rounded-xl border border-slate-300 px-4 py-2 text-sm"
             </form>
         </div>
     )
