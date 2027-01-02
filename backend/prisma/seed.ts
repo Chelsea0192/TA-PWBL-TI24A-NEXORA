@@ -51,3 +51,6 @@ async function main() {
   ],
 
   const facilities: { id: number }[] = [];
+  for (const f of facilityNames) {
+    
+  }
