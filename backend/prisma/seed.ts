@@ -98,5 +98,5 @@ const roomsData = [
     },
 ];
 for (const r of roomsData) {
-    
+     await prisma.room.upsert({
 }
