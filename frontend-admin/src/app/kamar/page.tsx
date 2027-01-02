@@ -31,5 +31,6 @@ export default function AdminKamarPage() {
                 name,
                 type,
                 price: Number(price),
+                capacity: Number(capacity),
     }
 }
