@@ -16,4 +16,4 @@ export default function AdminFasilitasPage() {
 
    useEffect(() => {
     loadFacilities();
-}
+ }, []);
