@@ -95,4 +95,5 @@ const roomsData = [
     capacity: 4,
     imageUrl: '/images/room-suite.svg',
     description: 'Suite mewah dengan ruang tamu terpisah, pemandangan kota, dan akses penuh fasilitas hotel.',
-    }
+    },
+];
