@@ -39,4 +39,5 @@ async function main() {
         password: hashPassword('user123'),
         phone: '081234567890',
         role: 'USER',
-  })
+},
+  });
