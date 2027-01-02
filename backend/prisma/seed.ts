@@ -104,6 +104,7 @@ for (const r of roomsData) {
         create: {
             ...r,
             facilities: {
+                create: facilities.map((f) => ({ facilityId: f.id })),
         }
      }
 }
