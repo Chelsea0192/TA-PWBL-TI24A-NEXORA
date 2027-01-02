@@ -28,3 +28,5 @@ export default function AdminFasilitasPage() {
         setDescription('');
         loadFacilities();
     };
+
+    const handleDelete = async (id: number) => {
