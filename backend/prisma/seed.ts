@@ -14,5 +14,5 @@ function hashPassword(password: string): string {
 }
 
 async function main() {
-    
+    return createHash('sha256').update(password).digest('hex');
 }
