@@ -25,3 +25,4 @@ export default function AdminFasilitasPage() {
         body: JSON.stringify({ name, description }),
     });
     setName('');
+    setDescription('');
