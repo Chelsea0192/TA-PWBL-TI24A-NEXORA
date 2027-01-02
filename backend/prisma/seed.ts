@@ -60,3 +60,4 @@ async function main() {
   facilities.push(fac);
    }
     const roomsData = [
+        {
