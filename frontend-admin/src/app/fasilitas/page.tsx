@@ -39,7 +39,7 @@ export default function AdminFasilitasPage() {
             <h1 className="text-2xl font-bold text-slate-900">Kelola Fasilitas</h1>
 
             <form
-            
+            onSubmit={handleCreate}
             >
 
             </form>
