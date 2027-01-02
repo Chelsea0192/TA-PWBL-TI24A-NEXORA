@@ -39,5 +39,6 @@ export default function AdminKamarPage() {
         setName('');
         setPrice('');
         setDescription('');
+        loadRooms();
     }
 }
