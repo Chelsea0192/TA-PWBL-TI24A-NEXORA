@@ -72,4 +72,5 @@ const roomsData = [
     {
     roomNumber: '102',
     name: 'Arcefa Deluxe Room',
+    type: 'Deluxe',
     }
