@@ -25,5 +25,6 @@ export default function AdminKamarPage() {
     const handleCreate = async (e: React.FormEvent) => {
         e.preventDefault();
         await apiFetch('/rooms', {
+            method: 'POST',
     }
 }
