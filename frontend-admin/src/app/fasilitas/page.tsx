@@ -26,3 +26,4 @@ export default function AdminFasilitasPage() {
     });
     setName('');
     setDescription('');
+    loadFacilities();
