@@ -45,6 +45,7 @@ export default function AdminFasilitasPage() {
                 <input
                 required
                 placeholder="Nama Fasilitas (mis. Wi-Fi Gratis, AC, Kolam Renang)"
+                value={name}
             </form>
         </div>
     )
