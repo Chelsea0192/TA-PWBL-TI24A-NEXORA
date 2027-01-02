@@ -112,3 +112,5 @@ for (const r of roomsData) {
 
 console.log('Seed data Hotel Arcefa berhasil ditambahkan!');
 }
+
+main()
