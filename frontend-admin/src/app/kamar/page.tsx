@@ -8,4 +8,5 @@ import { Room } from '@/types';
 export default function AdminKamarPage() {
     const [rooms, setRooms] = useState<Room[]>([]);
     const [roomNumber, setRoomNumber] = useState('');
+     const [name, setName] = useState('');
 }
