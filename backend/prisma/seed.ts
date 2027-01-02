@@ -69,3 +69,6 @@ const roomsData = [
     imageUrl: '/images/room-standard.jpg',
     description: 'Kamar nyaman dan bersih, cocok untuk perjalanan bisnis maupun liburan singkat.',
     },
+    {
+    roomNumber: '102',
+    }
