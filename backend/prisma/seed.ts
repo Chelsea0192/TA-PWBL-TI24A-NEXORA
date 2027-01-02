@@ -36,4 +36,5 @@ async function main() {
      create: {
         name: 'Budi Santoso',
         email: 'budi@arcefa.com',
+        password: hashPassword('user123'),
   })
