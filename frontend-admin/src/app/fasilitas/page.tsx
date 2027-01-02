@@ -33,3 +33,7 @@ export default function AdminFasilitasPage() {
         await apiFetch(`/facilities/${id}`, { method: 'DELETE' });
         loadFacilities();
     };
+
+    return (
+        
+    )
