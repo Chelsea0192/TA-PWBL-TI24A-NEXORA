@@ -37,5 +37,11 @@ export default function AdminFasilitasPage() {
     return (
         <div className="p-8">
             <h1 className="text-2xl font-bold text-slate-900">Kelola Fasilitas</h1>
+
+            <form
+            
+            >
+
+            </form>
         </div>
     )
