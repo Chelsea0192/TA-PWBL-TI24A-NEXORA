@@ -45,4 +45,5 @@ async function main() {
   const facilityNames = [
     { name: 'Wi-Fi Gratis', description: 'Internet cepat 24 jam' },
     { name: 'AC', description: 'Pendingin ruangan otomatis' },
+    { name: 'Smart TV', description: 'TV layar datar dengan layanan streaming' },
   ]
