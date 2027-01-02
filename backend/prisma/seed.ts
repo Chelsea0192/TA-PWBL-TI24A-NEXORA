@@ -105,6 +105,6 @@ for (const r of roomsData) {
             ...r,
             facilities: {
                 create: facilities.map((f) => ({ facilityId: f.id })),
-        }
-     }
-}
+      },
+},
+});
