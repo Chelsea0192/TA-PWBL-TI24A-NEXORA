@@ -19,4 +19,5 @@ export default function AdminKamarPage() {
     };
 
     useEffect(() => {
+        loadRooms();
 }
