@@ -103,6 +103,7 @@ for (const r of roomsData) {
         update: {},
         create: {
             ...r,
+            facilities: {
         }
      }
 }
