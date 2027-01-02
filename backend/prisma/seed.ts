@@ -58,6 +58,8 @@ async function main() {
         create: f,
   });
   facilities.push(fac);
-   }
-    const roomsData = [
-        {
+}
+const roomsData = [
+    {
+    roomNumber: '101',
+    name: 'Arcefa Standard Room'
