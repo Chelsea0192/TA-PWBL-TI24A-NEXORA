@@ -34,4 +34,5 @@ async function main() {
     where: { email: 'budi@arcefa.com' },
      update: {},
      create: {
+        name: 'Budi Santoso',
   })
