@@ -38,4 +38,5 @@ async function main() {
         email: 'budi@arcefa.com',
         password: hashPassword('user123'),
         phone: '081234567890',
+        role: 'USER',
   })
