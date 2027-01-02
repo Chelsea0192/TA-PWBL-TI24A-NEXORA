@@ -76,4 +76,7 @@ const roomsData = [
     price: 550000,
     imageUrl: '/images/room-deluxe.svg',
     description: 'Kamar luas dengan jendela besar, pencahayaan hangat, dan fasilitas lengkap.',
+    },
+    {
+    roomNumber: '201',
     }
