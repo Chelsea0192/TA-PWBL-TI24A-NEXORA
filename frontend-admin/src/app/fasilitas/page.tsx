@@ -6,5 +6,5 @@ import { apiFetch } from '@/lib/api';
 import { Facility } from '@/types';
 
 export default function AdminFasilitasPage() {
-    
+    const [facilities, setFacilities] = useState<Facility[]>([]);
 }
