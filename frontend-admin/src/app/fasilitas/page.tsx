@@ -23,3 +23,4 @@ export default function AdminFasilitasPage() {
     await apiFetch('/facilities', {
         method: 'POST',
         body: JSON.stringify({ name, description }),
+    });
