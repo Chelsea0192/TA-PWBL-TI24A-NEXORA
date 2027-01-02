@@ -17,3 +17,5 @@ export default function AdminFasilitasPage() {
    useEffect(() => {
     loadFacilities();
  }, []);
+
+ const handleCreate = async (e: React.FormEvent) => {
