@@ -82,4 +82,5 @@ const roomsData = [
     name: 'Arcefa Executive Room',
     type: 'Deluxe',
     price: 750000,
+    capacity: 3,
     }
