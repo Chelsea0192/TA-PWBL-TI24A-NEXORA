@@ -46,6 +46,7 @@ export default function AdminFasilitasPage() {
                 required
                 placeholder="Nama Fasilitas (mis. Wi-Fi Gratis, AC, Kolam Renang)"
                 value={name}
+                onChange={(e) => setName(e.target.value)}
             </form>
         </div>
     )
