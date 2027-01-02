@@ -13,4 +13,8 @@ export default function AdminKamarPage() {
     const [price, setPrice] = useState('');
     const [capacity, setCapacity] = useState('2');
     const [description, setDescription] = useState('');
+
+    const loadRooms = () => {
+        
+    }
 }
