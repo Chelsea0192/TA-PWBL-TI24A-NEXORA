@@ -77,6 +77,7 @@ export default function AdminFasilitasPage() {
                         </div>
                         <button
                         onClick={() => handleDelete(f.id)}
+                        className="text-red-600 hover:text-red-800"
             </div>
         </div>
     )
