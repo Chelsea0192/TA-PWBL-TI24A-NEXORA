@@ -66,3 +66,4 @@ const roomsData = [
     type: 'Standard',
     price: 350000,
     capacity: 2,
+    imageUrl: '/images/room-standard.jpg',
