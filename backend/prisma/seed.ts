@@ -4,3 +4,4 @@ import { createHash } from 'crypto';
 import { Pool } from 'pg';
 
 const connectionString =
+ process.env.DATABASE_URL ??
