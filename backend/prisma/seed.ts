@@ -54,4 +54,5 @@ async function main() {
   for (const f of facilityNames) {
     const fac = await prisma.facility.upsert({
         where: { name: f.name },
+        update: {},
   }
