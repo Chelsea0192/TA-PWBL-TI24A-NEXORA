@@ -51,6 +51,7 @@ export default function AdminFasilitasPage() {
                 />
                 <input
                 placeholder="Deskripsi"
+                value={description}
             </form>
         </div>
     )
