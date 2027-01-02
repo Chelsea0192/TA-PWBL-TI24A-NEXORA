@@ -29,3 +29,5 @@ async function main() {
             role: 'ADMIN',
  },
   });
+
+  await prisma.user.upsert({
