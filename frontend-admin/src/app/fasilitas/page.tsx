@@ -72,6 +72,7 @@ export default function AdminFasilitasPage() {
                         <div>
                         <h3 className="font-bold text-slate-900">{f.name}</h3>
                         <p className="text-xs text-slate-500"></p>
+                        {f.description || 'Fasilitas hotel'}
             </div>
         </div>
     )
