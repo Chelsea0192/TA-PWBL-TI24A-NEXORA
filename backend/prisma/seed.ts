@@ -86,4 +86,7 @@ const roomsData = [
     capacity: 3,
     imageUrl: '/images/room-deluxe.svg',
     description: 'Kamar eksklusif di lantai atas dengan area kerja dan sarapan pagi.',
+    },
+    {
+    roomNumber: '301',
     }
