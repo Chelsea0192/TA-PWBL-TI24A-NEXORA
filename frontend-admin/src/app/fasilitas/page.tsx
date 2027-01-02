@@ -11,4 +11,6 @@ export default function AdminFasilitasPage() {
     const [description, setDescription] = useState('');
 
     const loadFacilities = () => {
+        apiFetch<Facility[]>('/facilities').then(setFacilities).catch(console.error);
+  };
 }
