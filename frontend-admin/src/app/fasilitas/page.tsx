@@ -21,9 +21,10 @@ export default function AdminFasilitasPage() {
  const handleCreate = async (e: React.FormEvent) => {
     e.preventDefault();
     await apiFetch('/facilities', {
-        method: 'POST',
-        body: JSON.stringify({ name, description }),
-    });
-    setName('');
-    setDescription('');
-    loadFacilities();
+            method: 'POST',
+            body: JSON.stringify({ name, description }),
+        });
+        setName('');
+        setDescription('');
+        loadFacilities();
+    };
