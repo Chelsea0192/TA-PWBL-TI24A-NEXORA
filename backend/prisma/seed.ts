@@ -67,3 +67,4 @@ const roomsData = [
     price: 350000,
     capacity: 2,
     imageUrl: '/images/room-standard.jpg',
+    description: 'Kamar nyaman dan bersih, cocok untuk perjalanan bisnis maupun liburan singkat.',
