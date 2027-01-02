@@ -8,3 +8,7 @@ const connectionString =
    'postgresql://postgres:postgres@localhost:5432/TA-PWBL-TI24A-NEXORA?schema=public';
 const pool = new Pool({ connectionString });
 const prisma = new PrismaClient({ adapter: new PrismaPg(pool) });
+
+function hashPassword(password: string): string {
+    
+}
