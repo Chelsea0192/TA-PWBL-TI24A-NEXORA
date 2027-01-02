@@ -76,6 +76,7 @@ export default function AdminFasilitasPage() {
                         </p>
                         </div>
                         <button
+                        onClick={() => handleDelete(f.id)}
             </div>
         </div>
     )
