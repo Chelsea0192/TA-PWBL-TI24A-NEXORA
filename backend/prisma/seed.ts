@@ -46,4 +46,5 @@ async function main() {
     { name: 'Wi-Fi Gratis', description: 'Internet cepat 24 jam' },
     { name: 'AC', description: 'Pendingin ruangan otomatis' },
     { name: 'Smart TV', description: 'TV layar datar dengan layanan streaming' },
+    { name: 'Sarapan Pagi', description: 'Termasuk sarapan untuk tamu' },
   ]
