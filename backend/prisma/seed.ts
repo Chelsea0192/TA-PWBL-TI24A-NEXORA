@@ -85,4 +85,5 @@ const roomsData = [
     price: 750000,
     capacity: 3,
     imageUrl: '/images/room-deluxe.svg',
+    description: 'Kamar eksklusif di lantai atas dengan area kerja dan sarapan pagi.',
     }
