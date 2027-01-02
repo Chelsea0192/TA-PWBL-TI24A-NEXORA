@@ -45,5 +45,5 @@ export default function AdminKamarPage() {
     const handleDelete = async (id: number) => {
         await apiFetch(`/rooms/${id}`, { method: 'DELETE' });
         loadRooms();
-    }
+     };
 }
