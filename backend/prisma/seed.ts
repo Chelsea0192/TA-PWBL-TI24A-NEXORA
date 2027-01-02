@@ -24,4 +24,5 @@ async function main() {
         create: {
             name: 'Admin Hotel Arcefa',
             email: 'admin@arcefa.com',
+            password: hashPassword('admin123'),
 }
