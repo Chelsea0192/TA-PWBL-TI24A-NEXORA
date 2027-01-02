@@ -19,4 +19,5 @@ async function main() {
 
 async function main() {
     await prisma.user.upsert({
+        where: { email: 'admin@arcefa.com' },
 }
