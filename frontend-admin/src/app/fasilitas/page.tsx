@@ -75,6 +75,7 @@ export default function AdminFasilitasPage() {
                         {f.description || 'Fasilitas hotel'}
                         </p>
                         </div>
+                        <button
             </div>
         </div>
     )
