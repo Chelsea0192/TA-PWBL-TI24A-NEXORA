@@ -42,7 +42,7 @@ export default function AdminFasilitasPage() {
             onSubmit={handleCreate}
             className="mt-6 flex flex-wrap gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
             >
-
+                <input
             </form>
         </div>
     )
