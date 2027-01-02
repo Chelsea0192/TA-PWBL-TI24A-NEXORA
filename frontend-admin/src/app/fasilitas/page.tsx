@@ -68,6 +68,7 @@ export default function AdminFasilitasPage() {
                     <div
                     key={f.id}
                     className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+                    >
             </div>
         </div>
     )
