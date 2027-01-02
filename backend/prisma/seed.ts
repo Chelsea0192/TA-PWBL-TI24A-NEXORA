@@ -74,4 +74,5 @@ const roomsData = [
     name: 'Arcefa Deluxe Room',
     type: 'Deluxe',
     price: 550000,
+    imageUrl: '/images/room-deluxe.svg',
     }
