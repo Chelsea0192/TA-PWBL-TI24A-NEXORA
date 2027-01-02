@@ -41,4 +41,8 @@ export default function AdminKamarPage() {
         setDescription('');
         loadRooms();
     }
+
+    const handleDelete = async (id: number) => {
+        
+    }
 }
