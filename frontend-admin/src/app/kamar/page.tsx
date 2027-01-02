@@ -27,5 +27,6 @@ export default function AdminKamarPage() {
         await apiFetch('/rooms', {
             method: 'POST',
             body: JSON.stringify({
+                roomNumber,
     }
 }
