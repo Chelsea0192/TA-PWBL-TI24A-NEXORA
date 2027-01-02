@@ -25,4 +25,5 @@ async function main() {
             name: 'Admin Hotel Arcefa',
             email: 'admin@arcefa.com',
             password: hashPassword('admin123'),
+            phone: '081100000001',
 }
