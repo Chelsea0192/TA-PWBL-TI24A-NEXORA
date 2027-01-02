@@ -57,3 +57,4 @@ async function main() {
         update: {},
         create: f,
   });
+  facilities.push(fac);
