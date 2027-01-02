@@ -11,4 +11,5 @@ export default function AdminKamarPage() {
     const [name, setName] = useState('');
     const [type, setType] = useState('Deluxe')
     const [price, setPrice] = useState('');
+    const [capacity, setCapacity] = useState('2');
 }
