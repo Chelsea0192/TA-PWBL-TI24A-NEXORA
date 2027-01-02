@@ -16,5 +16,5 @@ export default function AdminKamarPage() {
 
     const loadRooms = () => {
         apiFetch<Room[]>('/rooms').then(setRooms).catch(console.error);
-    }
+    };
 }
