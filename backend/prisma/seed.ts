@@ -33,4 +33,5 @@ async function main() {
   await prisma.user.upsert({
     where: { email: 'budi@arcefa.com' },
      update: {},
+     create: {
   })
