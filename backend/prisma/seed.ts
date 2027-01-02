@@ -89,4 +89,5 @@ const roomsData = [
     },
     {
     roomNumber: '301',
+    name: 'Arcefa Presidential Suite',
     }
