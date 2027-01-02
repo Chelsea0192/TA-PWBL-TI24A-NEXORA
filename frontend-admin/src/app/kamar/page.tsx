@@ -6,5 +6,5 @@ import { apiFetch, formatRupiah } from '@/lib/api';
 import { Room } from '@/types';
 
 export default function AdminKamarPage() {
-    
+    const [rooms, setRooms] = useState<Room[]>([]);
 }
