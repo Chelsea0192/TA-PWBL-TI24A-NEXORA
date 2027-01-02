@@ -12,3 +12,7 @@ const prisma = new PrismaClient({ adapter: new PrismaPg(pool) });
 function hashPassword(password: string): string {
     return createHash('sha256').update(password).digest('hex');
 }
+
+async function main() {
+    
+}
