@@ -19,3 +19,4 @@ export default function AdminFasilitasPage() {
  }, []);
 
  const handleCreate = async (e: React.FormEvent) => {
+    e.preventDefault();
