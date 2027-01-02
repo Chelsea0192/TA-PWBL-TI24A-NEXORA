@@ -56,6 +56,7 @@ export default function AdminFasilitasPage() {
                 className="flex-1 rounded-xl border border-slate-300 px-4 py-2 text-sm"
                 />
                 <button
+                type="submit"
             </form>
         </div>
     )
