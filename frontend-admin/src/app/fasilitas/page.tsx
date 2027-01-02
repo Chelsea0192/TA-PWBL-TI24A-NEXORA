@@ -24,3 +24,4 @@ export default function AdminFasilitasPage() {
         method: 'POST',
         body: JSON.stringify({ name, description }),
     });
+    setName('');
