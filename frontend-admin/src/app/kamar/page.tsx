@@ -29,5 +29,7 @@ export default function AdminKamarPage() {
             body: JSON.stringify({
                 roomNumber,
                 name,
+                type,
+                price: Number(price),
     }
 }
