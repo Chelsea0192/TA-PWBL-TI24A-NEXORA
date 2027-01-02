@@ -22,4 +22,5 @@ async function main() {
         where: { email: 'admin@arcefa.com' },
         update: {},
         create: {
+            name: 'Admin Hotel Arcefa',
 }
