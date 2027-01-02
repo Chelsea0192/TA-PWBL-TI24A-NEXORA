@@ -35,4 +35,5 @@ async function main() {
      update: {},
      create: {
         name: 'Budi Santoso',
+        email: 'budi@arcefa.com',
   })
