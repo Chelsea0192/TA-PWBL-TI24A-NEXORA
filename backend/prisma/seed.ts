@@ -114,3 +114,6 @@ console.log('Seed data Hotel Arcefa berhasil ditambahkan!');
 }
 
 main()
+.catch((e) => {
+    
+}
