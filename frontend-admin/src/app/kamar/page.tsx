@@ -15,6 +15,6 @@ export default function AdminKamarPage() {
     const [description, setDescription] = useState('');
 
     const loadRooms = () => {
-        
+        apiFetch<Room[]>('/rooms').then(setRooms).catch(console.error);
     }
 }
