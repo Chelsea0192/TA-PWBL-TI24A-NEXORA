@@ -22,3 +22,4 @@ export default function AdminFasilitasPage() {
     e.preventDefault();
     await apiFetch('/facilities', {
         method: 'POST',
+        body: JSON.stringify({ name, description }),
