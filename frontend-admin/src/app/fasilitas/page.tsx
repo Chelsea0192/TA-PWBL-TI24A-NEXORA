@@ -52,6 +52,7 @@ export default function AdminFasilitasPage() {
                 <input
                 placeholder="Deskripsi"
                 value={description}
+                onChange={(e) => setDescription(e.target.value)}
             </form>
         </div>
     )
