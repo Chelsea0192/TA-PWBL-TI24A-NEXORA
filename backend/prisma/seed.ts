@@ -56,4 +56,4 @@ async function main() {
         where: { name: f.name },
         update: {},
         create: f,
-  }
+  });
